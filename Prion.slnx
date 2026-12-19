@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Prion/Prion.vcxproj" Id="00d283e5-913b-4c6b-9283-a4a1719a6201" />
+</Solution>
