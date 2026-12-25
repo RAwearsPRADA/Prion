@@ -148,6 +148,8 @@
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Network\Sesssion.hpp" />
+    <ClInclude Include="Service\Database.hpp" />
+    <ClInclude Include="Service\Validator.hpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
